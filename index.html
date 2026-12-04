@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1a3c2a">
+  <meta name="description" content="Sirabel — children's and gift books by Sri. Activity books, picture books, a dinosaur puzzle book, a journal for couples, jokes, family games, and a quiz for friends. Available on Amazon.">
+  <title>Sirabel — Children's &amp; gift books by Sri</title>
+  <style>
+    @font-face {
+      font-family: "Pacifico";
+      src: url("fonts/Pacifico-Regular.woff2") format("woff2");
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Poppins";
+      src: url("fonts/Poppins-Regular.woff2") format("woff2");
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Poppins";
+      src: url("fonts/Poppins-Medium.woff2") format("woff2");
+      font-weight: 500;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Poppins";
+      src: url("fonts/Poppins-SemiBold.woff2") format("woff2");
+      font-weight: 600;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Poppins";
+      src: url("fonts/Poppins-Bold.woff2") format("woff2");
+      font-weight: 700;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    :root {
+      --cream: #fbf6ee;
+      --paper: #ffffff;
+      --ink: #1b1530;
+      --muted: #5c5670;
+      --green: #1a3c2a;
+      --green-soft: #245c3c;
+      --cranberry: #b01c32;
+      --amazon: #222222;
+      --soon: #6a5420;
+      --soon-bg: #f4e6c4;
+      --shadow: 0 10px 30px rgba(27, 21, 48, 0.10);
+      --radius: 20px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { background: var(--cream); color: var(--ink); }
+    body {
+      font-family: "Poppins", "Segoe UI", system-ui, sans-serif;
+      font-size: 16px;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+    img { max-width: 100%; height: auto; display: block; }
+
+    .wrap {
+      width: min(440px, 100%);
+      margin: 0 auto;
+      padding: 0 18px 48px;
+    }
+
+    header.hero {
+      text-align: center;
+      padding: 36px 8px 28px;
+    }
+    .wordmark {
+      font-family: "Pacifico", Georgia, cursive;
+      font-size: 52px;
+      line-height: 1.1;
+      color: var(--green);
+      font-weight: 400;
+    }
+    .tagline {
+      margin-top: 8px;
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--muted);
+    }
+    .intro {
+      margin: 16px auto 0;
+      max-width: 34em;
+      font-size: 14.5px;
+      color: var(--ink);
+    }
+
+    .section-label {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin: 28px 0 14px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--green);
+    }
+    .section-label::before,
+    .section-label::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: #d7cbb6;
+    }
+
+    .card {
+      background: var(--paper);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 16px 16px 18px;
+      margin-bottom: 18px;
+    }
+    .cover-wrap {
+      border-radius: 14px;
+      overflow: hidden;
+      background: #f3ece1;
+      box-shadow: 0 8px 20px rgba(27, 21, 48, 0.12);
+    }
+    .cover-wrap img {
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      object-fit: contain;
+      object-position: center;
+      background: #f3ece1;
+    }
+    .meta { padding: 14px 4px 0; }
+    .pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+    .audience,
+    .pick {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      border-radius: 999px;
+      padding: 3px 10px;
+    }
+    .audience {
+      background: #e8f3ec;
+      color: var(--green-soft);
+    }
+    .audience.friends {
+      background: #fde8f0;
+      color: #9a2a5a;
+    }
+    .pick {
+      background: #fff;
+      color: var(--cranberry);
+      border: 1.5px solid #f0d0d4;
+    }
+    h2 {
+      font-size: 21px;
+      line-height: 1.25;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+    .blurb {
+      font-size: 14.5px;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+    .btns {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      min-height: 46px;
+      border-radius: 999px;
+      padding: 10px 16px;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      text-align: center;
+      border: 0;
+    }
+    .btn-amazon {
+      background: var(--amazon);
+      color: #fff;
+    }
+    .btn-amazon:hover { background: #000; }
+    .coming-soon {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      min-height: 46px;
+      border-radius: 999px;
+      padding: 10px 16px;
+      background: var(--soon-bg);
+      color: var(--soon);
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .note {
+      font-size: 11.5px;
+      color: var(--muted);
+      text-align: center;
+      margin-top: 10px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 18px 8px 8px;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+    footer strong { color: var(--green); font-weight: 600; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <div class="wordmark">Sirabel</div>
+      <p class="tagline">Children's &amp; gift books by Sri</p>
+      <p class="intro">A bookshelf of children's activity and picture books, plus thoughtful gifts for families, friends, and couples. Titles that are live have Amazon links below; others are coming soon.</p>
+    </header>
+
+    <p class="section-label">Available now</p>
+
+    <article class="card" id="guess-what-i-see-at-christmas">
+      <div class="cover-wrap">
+        <img src="img/guess-what-i-see-at-christmas-cover.jpg" width="880" height="1171" alt="Cover of Guess What I See at Christmas! by Sri, a Sirabel picture book for ages 2 to 5">
+      </div>
+      <div class="meta">
+        <div class="pills">
+          <span class="audience">Ages 2–5</span>
+          <span class="pick">Christmas pick</span>
+        </div>
+        <h2>Guess What I See at Christmas!</h2>
+        <p class="blurb">Can YOU guess what I see? This cozy Christmas guessing game turns story time into learning time.</p>
+        <div class="btns">
+          <a class="btn btn-amazon" href="https://www.amazon.com/dp/B0HTPWBC5B">Amazon · Hardcover · $24.99</a>
+          <a class="btn btn-amazon" href="https://www.amazon.com/dp/B0HTBWQJ6V">Amazon · Paperback · $17.99</a>
+          <a class="btn btn-amazon" href="https://www.amazon.com/dp/B0HHYJK47X">Amazon · Kindle · $5.99</a>
+        </div>
+        <p class="note">An A to Z picture book for toddlers and preschoolers. Prices are Amazon.com (US), checked December 3, 2026. The paperback is usually the quicker ship if you need it soon.</p>
+      </div>
+    </article>
+
+    <article class="card" id="my-merry-christmas-activity-book">
+      <div class="cover-wrap">
+        <img src="img/my-merry-christmas-activity-book-cover.jpg" width="880" height="1171" alt="Cover of My Merry Christmas Activity Book by Sri, a Sirabel activity book for kids ages 4 to 8">
+      </div>
+      <div class="meta">
+        <div class="pills">
+          <span class="audience">Ages 4–8</span>
+          <span class="pick">Christmas pick</span>
+        </div>
+        <h2>My Merry Christmas Activity Book</h2>
+        <p class="blurb">Keep little hands happily busy all December long! Coloring, mazes, dot-to-dot, word searches and more.</p>
+        <div class="btns">
+          <a class="btn btn-amazon" href="https://www.amazon.com/dp/B0HTPBT2QQ">Amazon · Hardcover · $16.99</a>
+          <a class="btn btn-amazon" href="https://www.amazon.com/dp/B0HT9FN28B">Amazon · Paperback · $9.99</a>
+          <a class="btn btn-amazon" href="https://www.amazon.com/dp/B0HJ145LHS">Amazon · Kindle · $4.99</a>
+        </div>
+        <p class="note">A screen-free holiday gift and stocking stuffer. The Kindle edition is a finger-play puzzle book (no coloring or write-in pages).</p>
+      </div>
+    </article>
+
+    <article class="card" id="dinosaur-detectives">
+      <div class="cover-wrap">
+        <img src="img/dinosaur-detectives-cover.jpg" width="880" height="1138" alt="Cover of Dinosaur Detectives: Find, Match, Count, and Solve, a Sirabel picture activity book for ages 3 to 7">
+      </div>
+      <div class="meta">
+        <div class="pills">
+          <span class="audience">Ages 3–7</span>
+        </div>
+        <h2>Dinosaur Detectives</h2>
+        <p class="blurb">Help Pip and Fern solve little dinosaur mysteries! 54 picture puzzles to find, match, count and solve.</p>
+        <div class="btns">
+          <a class="btn btn-amazon" href="https://www.amazon.com/dp/B0HTB3JVDW">Amazon · Paperback · $9.99</a>
+        </div>
+        <p class="note">An 8.5 × 11 inch paperback picture activity book. Price checked on Amazon.com (US), December 3, 2026. No other format appeared on the product page.</p>
+      </div>
+    </article>
+
+    <article class="card" id="until-our-next-hello">
+      <div class="cover-wrap">
+        <img src="img/until-our-next-hello-cover.jpg" width="880" height="1320" alt="Cover of Until Our Next Hello, a Sirabel journal of letters, memories, and shared moments">
+      </div>
+      <div class="meta">
+        <div class="pills">
+          <span class="audience friends">A journal for two</span>
+        </div>
+        <h2>Until Our Next Hello</h2>
+        <p class="blurb">Keep the little stories that do not fit into a text message. A guided exchange journal for couples living apart.</p>
+        <div class="btns">
+          <a class="btn btn-amazon" href="https://www.amazon.com/dp/B0HT86D5ZG">Amazon · Paperback · $11.99</a>
+        </div>
+        <p class="note">A Journal of Letters, Memories, and Shared Moments. Paperback on Amazon.com (US), price checked December 3, 2026. No other format appeared on the product page.</p>
+      </div>
+    </article>
+
+    <p class="section-label">Coming soon</p>
+
+    <article class="card" id="ho-ho-ha-ha-christmas-jokes">
+      <div class="cover-wrap">
+        <img src="img/ho-ho-ha-ha-christmas-jokes-cover.jpg" width="880" height="1313" loading="lazy" alt="Cover of Ho Ho Ha Ha! Christmas Jokes for Kids by Sri, a Sirabel joke book for ages 6 to 12">
+      </div>
+      <div class="meta">
+        <div class="pills">
+          <span class="audience">Ages 6–12</span>
+        </div>
+        <h2>Ho Ho Ha Ha! Christmas Jokes for Kids</h2>
+        <p class="blurb">Make this Christmas the funniest one ever! More than 300 original, clean, kid-friendly jokes, riddles, knock-knocks and Would You Rather questions.</p>
+        <p class="coming-soon">Coming soon to Amazon</p>
+        <p class="note">A laugh-out-loud stocking stuffer for boys and girls. The Amazon link will appear here once this title is live.</p>
+      </div>
+    </article>
+
+    <article class="card" id="christmas-family-game-night">
+      <div class="cover-wrap">
+        <img src="img/christmas-family-game-night-cover.jpg" width="880" height="1313" loading="lazy" alt="Cover of Christmas Family Game Night by Sri, a Sirabel game book for kids, teens and adults">
+      </div>
+      <div class="meta">
+        <div class="pills">
+          <span class="audience">Kids, teens &amp; adults</span>
+        </div>
+        <h2>Christmas Family Game Night</h2>
+        <p class="blurb">Turn a quiet Christmas get-together into the best night of the holidays! Just open the book, pick a game and play — no cards, boards or prep.</p>
+        <p class="coming-soon">Coming soon to Amazon</p>
+        <p class="note">Charades, trivia, Would You Rather, Truth or Dare, 60-second challenges and more. The Amazon link will appear here once this title is live.</p>
+      </div>
+    </article>
+
+    <article class="card" id="prove-you-know-me">
+      <div class="cover-wrap">
+        <img src="img/prove-you-know-me-cover.jpg" width="880" height="1313" loading="lazy" alt="Cover of Prove You Know Me! by Sri, a Sirabel quiz game for best friends, couples and siblings">
+      </div>
+      <div class="meta">
+        <div class="pills">
+          <span class="audience friends">Friends, couples &amp; siblings</span>
+        </div>
+        <h2>Prove You Know Me!</h2>
+        <p class="blurb">Think you know me? Prove it! A laugh-out-loud “How Well Do You Know Me?” quiz game for any two people — a thoughtful gift for Valentine’s Day, birthdays and cozy nights in.</p>
+        <p class="coming-soon">Coming soon to Amazon</p>
+        <p class="note">300 questions. The paperback and hardcover have writing lines and keepsake pages; the Kindle edition is played out loud. The Amazon link will appear here once this title is live.</p>
+      </div>
+    </article>
+
+    <footer>
+      <p><strong>Sirabel</strong> · Children's &amp; gift books by Sri</p>
+      <p>Independently published · Available on Amazon.com (US)</p>
+      <p>Prices on this page were checked December 3, 2026, and may change.</p>
+    </footer>
+  </div>
+</body>
+</html>
